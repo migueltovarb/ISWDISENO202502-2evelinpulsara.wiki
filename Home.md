@@ -1,33 +1,14 @@
-# ¡Bienvenido a la wiki de ISWDISENO10196-33!
+¡bienvenido a la wiki de ISWDISENO10196-33!
 
-Esta wiki contiene toda la documentación del proyecto **Plataforma de Registro y Control de Eventos**
----
+#  Contenido
 
-## 📄 Contenido
+## [📌 Introducción](./Introduccion.md)
+## [🌷Video del proyecto](./VideoDelProyecto.md)
+## [🏛️Arquitectura del Sistema](./Arquitectura.md)
+## [📁Base de Datos](./BaseDeDatos.md)
+## [📍API Endpoints](./API.md)
+## [👤Historias de Usuario](./HistoriasDeUsuario.md)
+## [🗂️User story mapping](./UserStoryMapping.md)
+## [📄Requerimientos Funcionales](./RequerimientosFuncionales.md)
+## [📄Requerimientos No Funcionales](./RequerimientosNoFuncionales.md)
 
-### 📌 Introducción
-> [👉 Ir a Introducción](Introduccion)
-
-### 🎬 Video del proyecto
-> [👉 Ver video del proyecto](VideoDelProyecto)
-
-### 🏛️ Arquitectura del Sistema
-> [👉 Ver arquitectura técnica](ArquitecturaDelSistema)
-
-### 💾 Base de Datos
-> [👉 Ver modelo de datos y entidades](BaseDeDatos)
-
-### 📍 API Endpoints
-> [👉 Ver endpoints REST y ejemplos JSON](APIEndpoints)
-
-### 👤 Historias de Usuario
-> [👉 Ver lista completa con identificadores HU001, HU002...](HistoriasDeUsuario)
-
-### 🗺️ User Story Mapping
-> [👉 Ver mapa visual de historias por épicas](UserStoryMapping)
-
-### 📋 Requerimientos Funcionales
-> [👉 Ver especificación detallada de funcionalidades](RequisitosFuncionales)
-
-### 🛡️ Requerimientos No Funcionales
-> [👉 Ver criterios de rendimiento, seguridad, usabilidad](RequisitosNoFuncionales)

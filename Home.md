@@ -4,7 +4,7 @@
 
 ## [📌 Introducción](./Introduccion.md)
 ## [🌷Video del proyecto](./VideoDelProyecto.md)
-## [🏛️Arquitectura del Sistema](./Arquitectura.md)
+## [🏛️Diagramas del Sistema](./Diagramas.md)
 ## [📁Base de Datos](./BaseDeDatos.md)
 ## [📍API Endpoints](./API.md)
 ## [👤Historias de Usuario](./HistoriasDeUsuario.md)

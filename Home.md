@@ -6,7 +6,6 @@
 ## [🌷Video del proyecto](./VideoDelProyecto.md)
 ## [🏛️Diagramas del Sistema](./Diagramas.md)
 ## [📁Base de Datos](./BaseDeDatos.md)
-## [📍API Endpoints](./API.md)
 ## [👤Historias de Usuario](./HistoriasDeUsuario.md)
 ## [🗂️User story mapping](./UserStoryMapping.md)
 ## [📄Requerimientos Funcionales](./RequerimientosFuncionales.md)

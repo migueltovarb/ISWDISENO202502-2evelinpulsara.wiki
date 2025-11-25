@@ -1,17 +1,11 @@
-| ID   | Categoría                 | Descripción del Requerimiento                                                                                      |
-|------|---------------------------|--------------------------------------------------------------------------------------------------------------------|
-| RF-01 | Gestión de Usuarios       | Permitir registro y autenticación de usuarios mediante correo electrónico y contraseña.                          |
-| RF-02 | Gestión de Usuarios       | Permitir recuperación de contraseña mediante envío de enlace de restablecimiento por correo electrónico.         |
-| RF-03 | Gestión de Usuarios       | Permitir a los usuarios consultar su historial de eventos asistidos y el estado actual de sus inscripciones.     |
-| RF-04 | Gestión de Eventos        | Permitir al organizador crear, editar, eliminar y consultar eventos.                                              |
-| RF-05 | Gestión de Eventos        | Permitir al organizador establecer la capacidad máxima de un evento.                                              |
-| RF-06 | Gestión de Eventos        | Permitir al organizador cambiar el estado del evento (ej. activo, cancelado, completo, finalizado).               |
-| RF-07 | Gestión de Eventos        | Permitir al organizador ver la lista de inscritos y estadísticas generales por evento (inscritos, cupos, etc.).   |
-| RF-08 | Inscripción               | Permitir a los usuarios inscribirse y cancelar su inscripción en eventos.                                         |
-| RF-09 | Inscripción               | Evitar que un usuario se inscriba más de una vez al mismo evento.                                                 |
-| RF-10 | Inscripción               | Validar automáticamente la capacidad máxima antes de aceptar una nueva inscripción.                               |
-| RF-11 | Inscripción               | Actualizar los cupos disponibles en tiempo real tras cada inscripción o cancelación.                              |
-| RF-12 | Inscripción / Notificación| Notificar automáticamente al organizador cuando se alcance la capacidad máxima de un evento.                      |
-| RF-13 | Búsqueda y Visualización  | Permitir búsqueda y filtrado de eventos por nombre, estado y ubicación.                                            |
-| RF-14 | Búsqueda y Visualización  | Mostrar detalles completos del evento: nombre, lugar, fecha/hora, capacidad máxima y cupos disponibles.           |
-| RF-15 | Notificación              | Enviar notificaciones automáticas a los usuarios ante: confirmación/cancelación de inscripción, cambios de estado del evento o cancelaciones. |
+| ID   | Categoría       | Descripción del Requerimiento                                                                                     |
+|------|-----------------|-------------------------------------------------------------------------------------------------------------------|
+| RNF-01 | Seguridad       | El sistema debe proteger la información mediante autenticación segura (ej. hashing de contraseñas, sesiones HTTP seguras) y control de acceso basado en roles (organizador vs. asistente). |
+| RNF-02 | Rendimiento     | La plataforma debe responder en **menos de 2 segundos** bajo condiciones normales de carga (hasta 100 usuarios concurrentes). |
+| RNF-03 | Escalabilidad   | Debe soportar el crecimiento en número de eventos y usuarios simultáneos (ej. +500 eventos activos, +5 000 usuarios) sin degradación perceptible en tiempos de respuesta. |
+| RNF-04 | Disponibilidad  | El servicio debe tener una disponibilidad mínima del **99% mensual**, con mecanismos de respaldo y recuperación ante fallos (ej. reinicio automático, logs de error). |
+| RNF-05 | Usabilidad      | La interfaz debe ser intuitiva, accesible y responsive: compatible con navegadores en **PC, tabletas y móviles** (diseño mobile-first recomendado). |
+| RNF-06 | Portabilidad    | El sistema debe operar correctamente en los navegadores más comunes (**Chrome, Firefox, Edge, Safari**) y sistemas operativos actuales (Windows, macOS, Linux, Android, iOS). |
+| RNF-07 | Integración     | Debe ser compatible con **MongoDB** como base de datos y exponer una API REST bien documentada, apta para pruebas con herramientas como **Postman** o Swagger. |
+| RNF-08 | Mantenibilidad  | La arquitectura debe estar **modularizada** (ej. capas de servicio, controlador, repositorio), con código documentado (JavaDoc/Swagger) y estructura CI/CD definida. |
+| RNF-09 | Soporte Técnico | Debe existir un mecanismo accesible (ej. formulario en la app, correo soporte@...) para reportar incidencias, con tiempo de respuesta estimado ≤ 48 h laborales. |

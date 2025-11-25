@@ -31,7 +31,7 @@ En esta sección se documentan las **vistas y diagramas fundamentales** de la Pl
 
 ### 🔎 Descripción:
 
-**No foto **
+<img width="745" height="543" alt="Despliegue" src="https://github.com/user-attachments/assets/a8f28a6d-c163-4e59-aa8d-5a421507c381" />
 
 ---
 

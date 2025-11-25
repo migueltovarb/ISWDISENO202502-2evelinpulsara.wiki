@@ -25,15 +25,6 @@ En esta sección se documentan las **vistas y diagramas fundamentales** de la Pl
 
 **No foto**
 
-### 🧱 Componentes típicos:
-- Estudiante
-- Profesor
-- Curso
-- Calificación
-- Asistencia
-- Tarea
-- Cuenta de Usuario
-
 ---
 
 ## 3. 🖥️ Diagrama de Despliegue 
@@ -41,14 +32,6 @@ En esta sección se documentan las **vistas y diagramas fundamentales** de la Pl
 ### 🔎 Descripción:
 
 **No foto **
-
-### 🧩 Componentes posibles:
-- Navegador Web (cliente)
-- Servidor Frontend (React, Angular, etc.)
-- API REST (Spring Boot, Node.js)
-- Base de Datos (PostgreSQL, MySQL)
-- Servidor de Autenticación (opcional)
-- Sistema de Reportes (opcional)
 
 ---
 
@@ -58,12 +41,6 @@ En esta sección se documentan las **vistas y diagramas fundamentales** de la Pl
 
 **No foto**
 
-### 🧩 Capas típicas:
-- Model (Entidades y lógica de negocio)
-- Repository (Acceso a datos)
-- Service (Servicios y reglas de negocio)
-- Controller (Puntos de entrada del sistema)
-
 ---
 
 ## 5. 📚 Diagrama de Clases
@@ -71,13 +48,6 @@ En esta sección se documentan las **vistas y diagramas fundamentales** de la Pl
 ### 🔎 Descripción:
 
 <img width="796" height="581" alt="Clases" src="https://github.com/user-attachments/assets/1853d247-676f-403f-b06a-5af89946d7ad" />
-
-
-### 🧩 Capas típicas:
-- Model (Entidades y lógica de negocio)
-- Repository (Acceso a datos)
-- Service (Servicios y reglas de negocio)
-- Controller (Puntos de entrada del sistema)
 
 ---
 
@@ -87,9 +57,3 @@ En esta sección se documentan las **vistas y diagramas fundamentales** de la Pl
 
 <img width="776" height="581" alt="Componentes" src="https://github.com/user-attachments/assets/566482af-45cc-41e9-8978-2c270323f89d" />
 
-
-### 🧩 Capas típicas:
-- Model (Entidades y lógica de negocio)
-- Repository (Acceso a datos)
-- Service (Servicios y reglas de negocio)
-- Controller (Puntos de entrada del sistema)

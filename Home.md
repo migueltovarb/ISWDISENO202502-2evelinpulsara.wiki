@@ -5,7 +5,7 @@
 ## [📌 Introducción](./Introduccion.md)
 ## [🌷Video del proyecto](./VideoDelProyecto.md)
 ## [🏛️Diagramas del Sistema](./Diagramas.md)
-## [📁Base de Datos](./BaseDeDatos.md)
+## [📁Códigos del Proyecto](./Codigos.md)
 ## [👤Historias de Usuario](./HistoriasDeUsuario.md)
 ## [🗂️User story mapping](./UserStoryMapping.md)
 ## [📄Requerimientos Funcionales](./RequerimientosFuncionales.md)
